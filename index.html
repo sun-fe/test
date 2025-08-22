@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>My Portfolio</title>
+    
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f9fa;
+      } 
+
+      /* Header */
+      .header-custom {
+        background: linear-gradient(to right, #007bff, #0056b3);
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      }
+
+      .header-custom h1 {
+        margin: 0;
+        font-size: 2.5rem;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+      }
+
+      .header-custom p {
+        margin: 10px 0 0 0;
+        font-size: 1.1rem;
+        opacity: 0.9;
+      }
+
+      /* Navigation */
+      .nav-custom {
+        background-color: #343a40;
+        padding: 0;
+      }
+
+      .nav-custom .nav-link {
+        color: white !important;
+        padding: 15px 20px;
+        transition: background-color 0.3s;
+      }
+
+      .nav-custom .nav-link:hover {
+        background-color: #495057;
+      }
+
+      /* Sections */
+      .section-padding {
+        padding: 40px 0;
+      }
+
+      .section-title {
+        color: #343a40;
+        border-bottom: 3px solid #007bff;
+        padding-bottom: 10px;
+        margin-bottom: 30px;
+        display: inline-block;
+      }
+
+      /* About section */
+      .about-section {
+        background-color: white;
+        border-radius: 10px;
+        padding: 30px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+      }
+
+      .profile-img {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        border: 5px solid #007bff;
+        object-fit: cover;
+        margin-bottom: 20px;
+      }
+
+      /* Project cards */
+      .project-card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        transition: transform 0.2s;
+        margin-bottom: 20px;
+      }
+
+      .project-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      }
+
+      .project-card img {
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .project-card .card-body {
+        padding: 20px;
+      }
+
+      .btn-primary-custom {
+        background-color: #007bff;
+        border-color: #007bff;
+        border-radius: 20px;
+        padding: 8px 20px;
+      }
+
+      .btn-primary-custom:hover {
+        background-color: #0056b3;
+        border-color: #0056b3;
+      }
+
+      /* Skills */
+      .skill-item {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+      }
+
+      .skill-icon {
+        font-size: 3rem;
+        margin-bottom: 15px;
+      }
+
+      /* Contact form */
+      .contact-form {
+        background: white;
+        border-radius: 10px;
+        padding: 30px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      }
+
+      .form-control {
+        border-radius: 8px;
+        border: 2px solid #e9ecef;
+        padding: 12px;
+      }
+
+      .form-control:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+      }
+
+      /* Footer */
+      .footer-custom {
+        background-color: #343a40;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 50px;
+      }
+
+      /* Simple animations */
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .fade-in {
+        animation: fadeIn 0.8s ease-in-out;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header-custom">
+      <div class="container">
+        <h1>สวัสดีครับ! ผมชื่อ นายฑีฆายุ</h1>
+        <p>นักศึกษาวิทยาลัยเทคนิคสัตหีบ | อยากเป็นโปรแกรมเมอร์</p>
+      </div>
+    </header>
+
+    <!-- ================= NAVIGATION ================= -->
+    <nav class="nav-custom">
+      <div class="container">
+        <ul class="nav nav-tabs border-0">
+          <li class="nav-item">
+            <a class="nav-link" href="#about">เกี่ยวกับฉัน</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">ความสามารถ</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">ผลงาน</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">ติดต่อ</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">เกี่ยวกับฉัน</h2>
+        <div class="about-section fade-in">
+          <div class="row align-items-center">
+            <div class="col-md-4 text-center">
+              <img src="img/68319080013.jpg" class="profile-img" alt="My Photo">
+            </div>
+            <div class="col-md-8">
+              <h3>สวัสดีครับ!</h3>
+              <p>ผมเป็นนักเรียนชั้น ปวส. ที่หลงใหลในการเขียนโปรแกรม ชอบเรียนรู้เทคโนโลยีใหม่ๆ</p>
+              <p>มีความสนใจในการพัฒนาเว็บไซต์ แอปพลิเคชัน และเกม อยากเรียนต่อในสาขาวิทยาการคอมพิวเตอร์</p>
+              <ul class="list-unstyled mt-3">
+                <li><strong>อายุ:</strong> 19 ปี</li>
+                <li><strong>จังหวัด:</strong> ชลบุรี</li>
+                <li><strong>งานอิดเรก:</strong> เขียนโปรแกรม, เล่นเกม, ฟังเพลง</li>
+                <li><strong>อีเมล:</strong> 68319080013@tatc.ac.th</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section id="skills" class="section-padding" style="background-color: #e9ecef;">
+      <div class="container">
+        <h2 class="section-title">ความสามารถ</h2>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="skill-item fade-in">
+              <div class="skill-icon" style="color: #e34c26;">💻</div>
+              <h4>HTML & CSS</h4>
+              <p>พื้นฐานการสร้างเว็บไซต์ เรียนรู้มา 2 ปี</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="skill-item fade-in">
+              <div class="skill-icon" style="color: #f7df1e;">⚡</div>
+              <h4>JavaScript</h4>
+              <p>เริ่มเรียนใหม่ๆ สนุกมาก ทำให้เว็บมีชีวิต</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="skill-item fade-in">
+              <div class="skill-icon" style="color: #3776ab;">🐍</div>
+              <h4>Python</h4>
+              <p>ภาษาแรกที่เรียน ใช้ทำโปรเจกต์โรงเรียน</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section id="projects" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">ผลงานของฉัน</h2>
+        <div class="row">
+          <!-- Project 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card fade-in">
+              <img src="img/Hacker-Cyber-Security-Internet-Sectricity.jpg" class="card-img-top" alt="Calculator">
+              <div class="card-body">
+                <h5 class="card-title">ออกแบบเว็บไซต์</h5>
+                <p class="card-text">โปรเจกต์แรกที่ทำ เขียนด้วย HTML, CSS, JavaScript ใช้เวลาทำ 1 สัปดาห์</p>
+                <a href="#" class="btn btn-primary btn-primary-custom">ดูโค้ด</a>
+              </div>
+            </div>
+          </div>
+          <!-- Project 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card fade-in">
+              <img src="img/12129152503_9f1f77938b_z.jpg" class="card-img-top" alt="To-do App">
+              <div class="card-body">
+                <h5 class="card-title">เจ้าของโอมากาเสะ</h5>
+                <p class="card-text">ร้านโอมากาเสะที่ดีที่สุดในจักรวาล</p>
+                <a href="#" class="btn btn-primary btn-primary-custom">ดูโปรเจกต์</a>
+              </div>
+            </div>
+          </div>
+          <!-- Project 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card fade-in">
+              <img src="img/images.jpg" class="card-img-top" alt="School Website">
+              <div class="card-body">
+                <h5 class="card-title">ทำเว็บตี๋น้อย168</h5>
+                <p class="card-text">ออกแบบเว็บตี๋น้อย168</p>
+                <a href="#" class="btn btn-primary btn-primary-custom">เยี่ยมชม</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <p class="text-muted">ยังมีโปรเจกต์อื่นๆ อีกเยอะ แต่อันเหล่านี้เป็นที่ภูมิใจมากที่สุด</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="section-padding" style="background-color: #e9ecef;">
+      <div class="container">
+        <h2 class="section-title">ติดต่อฉัน</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <div class="contact-form fade-in">
+              <h4 class="mb-4">ส่งข้อความหาฉัน</h4>
+              <form>
+                <div class="row mb-3">
+                  <div class="col-md-6">
+                    <label for="name" class="form-label">ชื่อ</label>
+                    <input type="text" class="form-control" id="name" placeholder="ชื่อของคุณ">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">อีเมล</label>
+                    <input type="email" class="form-control" id="email" placeholder="email@example.com">
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <label for="subject" class="form-label">เรื่อง</label>
+                  <input type="text" class="form-control" id="subject" placeholder="เรื่องที่ต้องการสอบถาม">
+                </div>
+                <div class="mb-3">
+                  <label for="message" class="form-label">ข้อความ</label>
+                  <textarea class="form-control" id="message" rows="5" placeholder="เขียนข้อความที่นี่..."></textarea>
+                </div>
+                <div class="text-center">
+                  <button type="submit" class="btn btn-primary btn-primary-custom btn-lg">ส่งข้อความ</button>
+                </div>
+              </form>
+              
+              <hr class="my-4">
+              
+              <div class="text-center">
+                <h5>ช่องทางอื่นๆ</h5>
+                <p><strong>Facebook:</strong> facebook.com/mystudentprofile</p>
+                <p><strong>Instagram:</strong> @my_student_ig</p>
+                <p><strong>LINE ID:</strong> mystudentline</p>
+                <p><strong>GitHub:</strong> github.com/mystudent</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer-custom">
+      <div class="container">
+        <p>&copy; 2025 Portfolio ของฉัน | ทำด้วยใจและความตั้งใจ</p>
+        <p class="mb-0">ขอบคุณที่แวะมาดูครับ!</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+      // Simple smooth scrolling
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        });
+      });
+
+      // Simple fade-in animation when scrolling
+      function animateOnScroll() {
+        const elements = document.querySelectorAll('.fade-in');
+        elements.forEach(element => {
+          const elementTop = element.getBoundingClientRect().top;
+          const elementVisible = 150;
+          
+          if (elementTop < window.innerHeight - elementVisible) {
+            element.style.opacity = '1';
+            element.style.transform = 'translateY(0)';
+          }
+        });
+      }
+
+      // Initialize animations
+      document.addEventListener('DOMContentLoaded', function() {
+        // Set initial state for fade-in elements
+        document.querySelectorAll('.fade-in').forEach(element => {
+          element.style.opacity = '0';
+          element.style.transform = 'translateY(20px)';
+          element.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+        });
+        
+        animateOnScroll();
+      });
+
+      window.addEventListener('scroll', animateOnScroll);
+
+      // Simple form validation
+      document.querySelector('form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('ขอบคุณที่ส่งข้อความมา! ฉันจะตอบกลับเร็วที่สุด');
+      });
+    </script>
+  </body>
+</html>#
